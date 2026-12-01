@@ -171,7 +171,8 @@ footer{padding:30px 0 50px;border-top:1px solid var(--bd);margin-top:40px}
 footer .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
 /* 하단 정돈(2026-12-01): 링크 → 사업자 정보(항목마다 얇은 세로선) → 저작권. 모든 페이지 같은 모양. */
 footer .ft{display:block;text-align:center}  /* 가운데 정렬 — 앱 로그인 화면 하단과 같게(운영자 2026-12-01) */
-.ft-links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px}
+.ft-links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 0}
+.ft-links a+a::before{content:"·";display:inline-block;margin:0 9px;color:var(--t3);font-weight:400}  /* 앱 로그인 화면 하단과 같은 구분점 */
 .ft-links a{font-size:13px;font-weight:600;color:var(--t2)}
 .ft-links a:hover{color:var(--teal)}
 .ft-biz{margin-top:14px;font-size:12px;line-height:1.9;color:var(--t3)}
@@ -183,6 +184,15 @@ footer .ft{display:block;text-align:center}  /* 가운데 정렬 — 앱 로그�
 .ft-cp{margin-top:8px;font-size:12px;color:var(--t3)}
 .ft-biz a[href^="tel"]{color:inherit;text-decoration:none}
 /* 휴대폰: 묶음마다 한 줄(회사·대표 / 사업자번호 / 통신판매업 / 주소 / 전화·이메일) — 항목마다 한 줄이면 너무 길다(운영자 2026-12-01) */
+/* 휴대폰: 사업자 정보는 접어 두고 '사업자 정보 ⌄'로 펼친다(운영자 2026-12-01, PG 심사 동안 PC는 늘 펼침) */
+.ft-toggle{display:none}
+@media(max-width:600px){
+  .ft-toggle{display:inline-flex;align-items:center;gap:4px;margin-top:12px;padding:2px 4px;background:none;border:0;font:inherit;font-size:12px;font-weight:600;color:var(--t3);cursor:pointer}
+  .ft-toggle .ar{display:inline-block;transition:transform .15s}
+  .biz-open .ft-toggle .ar{transform:rotate(180deg)}
+  .ft-biz{display:none;margin-top:6px}
+  .biz-open .ft-biz{display:block}
+}
 @media(max-width:600px){.ft-biz br{display:none}.ft-biz .g{display:block}.ft-biz .g+.g::before{display:none}.ft-biz span{white-space:normal}.ft-biz .g span{white-space:nowrap}.ft-biz .g .addr{white-space:normal}}
 footer .links a{font-size:13px;color:var(--t3);margin-left:14px}
 footer .links a:hover{color:var(--teal)}
