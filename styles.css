@@ -170,8 +170,8 @@ section{padding:54px 0}
 footer{padding:30px 0 50px;border-top:1px solid var(--bd);margin-top:40px}
 footer .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
 /* 하단 정돈(2026-12-01): 링크 → 사업자 정보(항목마다 얇은 세로선) → 저작권. 모든 페이지 같은 모양. */
-footer .ft{display:block}
-.ft-links{display:flex;flex-wrap:wrap;gap:4px 18px}
+footer .ft{display:block;text-align:center}  /* 가운데 정렬 — 앱 로그인 화면 하단과 같게(운영자 2026-12-01) */
+.ft-links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px}
 .ft-links a{font-size:13px;font-weight:600;color:var(--t2)}
 .ft-links a:hover{color:var(--teal)}
 .ft-biz{margin-top:14px;font-size:12px;line-height:1.9;color:var(--t3)}
