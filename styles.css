@@ -46,6 +46,24 @@ a{text-decoration:none;color:inherit}
 .guide-wrap .guide-cta .btn-p{color:#fff}
 .guide-wrap .guide-cta .btn-o{color:var(--navy)}
 .guide-back{font-size:14px;margin-top:18px}
+/* 요금 안내(/pricing, 2026-12-01) — PG 심사 '판매 상품: 설명·금액·환불 정보' */
+.plan-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0 8px}
+.plan{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:22px 22px 18px}
+.plan-plus{border-color:var(--teal);box-shadow:0 8px 24px rgba(34,139,134,.12)}
+.plan-name{font-size:15px;font-weight:700;color:var(--t2)}
+.plan-plus .plan-name{color:var(--teal)}
+.plan-price{font-size:28px;font-weight:800;letter-spacing:-.4px;margin:4px 0 6px;color:var(--navy)}
+.guide-wrap .plan-desc{font-size:13.5px;color:var(--t2);margin:0}
+.plan-tbl-wrap{overflow-x:auto}
+.plan-tbl,.plan-info{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--bd);border-radius:12px;overflow:hidden;font-size:14.5px;margin:10px 0}
+.plan-tbl th,.plan-tbl td,.plan-info th,.plan-info td{padding:11px 14px;border-bottom:1px solid var(--bd);text-align:left;color:var(--navy);vertical-align:top}
+.plan-tbl tr:last-child td,.plan-info tr:last-child th,.plan-info tr:last-child td{border-bottom:0}
+.plan-tbl thead th{background:#f5f7fa;font-size:13.5px;color:var(--t2)}
+.plan-tbl th+th,.plan-tbl td+td{text-align:center;width:84px;white-space:nowrap}
+.plan-tbl td+td{color:var(--teal);font-weight:700}
+.plan-info th{width:110px;background:#f5f7fa;font-size:13.5px;color:var(--t2);font-weight:700;white-space:nowrap}
+.guide-wrap .plan-foot{font-size:13.5px;color:var(--t2)}
+@media(max-width:560px){ .plan-grid{grid-template-columns:1fr} .plan-tbl th,.plan-tbl td,.plan-info th,.plan-info td{padding:10px 10px;font-size:13.5px} .plan-tbl th+th,.plan-tbl td+td{width:64px} .plan-info th{width:84px} }
 @media(max-width:560px){ .nav-r{gap:12px} .nav-link{font-size:13px} .nav .btn{padding:8px 14px;font-size:13px} .guide-wrap h1{font-size:25px} }
 /* hero */
 .hero{padding:64px 0 52px}
