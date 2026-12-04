@@ -383,6 +383,8 @@ section.chars{background:#fff8e6}
 .future{background:#fff;border:2px solid var(--navy);border-radius:22px;padding:26px 18px;text-align:center;box-shadow:4px 4px 0 var(--rito2);transition:transform .15s}
 .future:hover{transform:translateY(-5px) rotate(-1.5deg)}
 .future .em{font-size:36px;margin-bottom:10px}
+/* 공개 전 친구들은 실루엣(2026-12-05) — 남색 한 색, 카드에 110px. 공개하면 실제 그림으로 바꾼다 */
+.future .em img.sil{display:block;height:110px;width:auto;max-width:100%;margin:0 auto 4px;object-fit:contain;opacity:.8}   /* 살짝 비치게(운영자 2026-12-05) */
 .future b{font-family:'Jua',sans-serif;display:block;font-size:16px;margin-bottom:4px}
 .future span{display:block;font-size:13px;color:var(--t3);line-height:1.55}
 .future .soon{font-family:'Fredoka',sans-serif;display:inline-block;margin-top:12px;font-size:11px;font-weight:600;letter-spacing:.5px;color:var(--navy);background:var(--rito2);border:1.5px solid var(--navy);border-radius:20px;padding:3px 11px}
