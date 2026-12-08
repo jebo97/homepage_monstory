@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="format-detection" content="telephone=no, address=no, email=no"/>
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HTZ3LV5EJL"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-HTZ3LV5EJL');
+</script>
+<title>카드와 카드값 관리하기 — MonStory 사용 가이드</title>
+<meta name="description" content="몬스토리에서 카드를 등록하고 카드로 쓴 돈과 카드대금을 나눠 적는 방법. 결제일·이용기간 등록, 결제예정액, 결제일 기준으로 나갈 카드값 미리 보기, 실제로 낸 카드대금과 맞춰 보기까지."/>
+<link rel="canonical" href="https://home.monstory.app/guide/card"/>
+<meta name="robots" content="index,follow"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="MonStory"/>
+<meta property="og:title" content="카드와 카드값 관리하기 — MonStory 사용 가이드"/>
+<meta property="og:description" content="몬스토리에서 카드를 등록하고 카드로 쓴 돈과 카드대금을 나눠 적는 방법. 결제일·이용기간 등록, 결제예정액, 결제일 기준으로 나갈 카드값 미리 보기, 실제로 낸 카드대금과 맞춰 보기까지."/>
+<meta property="og:url" content="https://home.monstory.app/guide/card"/>
+<meta property="og:image" content="https://home.monstory.app/og-image.png"/>
+<meta property="og:locale" content="ko_KR"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png?v=5"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"/>
+<meta name="theme-color" content="#f0f4f9"/>
+<link rel="stylesheet" href="/styles.css?v=20261205a"/>
+</head>
+<body class="guide-page">
+  <div class="nav"><div class="wrap">
+    <a href="/"><img src="/logo/MonStory_wordmark.png" alt="MonStory"/></a>
+    <span class="nav-r"><a class="nav-link" href="/pricing">요금</a><a class="nav-link" href="/guide/">사용 가이드</a><a class="btn btn-p" href="https://monstory.app/">시작하기</a></span>
+  </div></div>
+  <main class="guide-wrap">
+    <p class="guide-crumb"><a href="/">홈</a> › <a href="/guide/">사용 가이드</a> › 카드와 카드값 관리하기</p>
+    <h1>카드와 카드값 관리하기</h1>
+    <p class="guide-lead">카드를 등록하고, 카드로 쓴 돈과 통장에서 빠져나간 카드대금을 따로 적는 방법입니다. 결제일과 이용기간을 넣어 두면 다음 결제일에 나갈 카드값을 카드별로 미리 볼 수 있어요.</p>
+
+    <h2>1. 카드 등록하기</h2>
+    <p><b>더보기 › 금융상품</b>에서 <b>카드</b> 탭을 열고 <b>＋ 카드 추가</b>를 누릅니다.</p>
+    <ul>
+      <li><b>카드명</b> — 가계부에 적을 때 고르는 이름입니다. 같은 카드는 늘 같은 이름으로 적어야 카드별 합계가 맞아요.</li>
+      <li><b>분류</b> — 신용카드·체크카드·기타 중에서 고릅니다. <b>체크카드</b>는 결제하는 날 통장에서 바로 빠지는 것으로 계산합니다(버스·지하철 후불 교통비는 제외).</li>
+      <li><b>결제일</b> — 카드값이 통장에서 빠져나가는 날(1~28일)입니다.</li>
+      <li><b>이용기간</b> — 그 결제일에 청구되는 사용 기간입니다. <b>카드사 명세서에 적힌 그대로</b> 넣으면 되고, 결제일이 있는 달이 <b>당월</b>이에요.</li>
+    </ul>
+    <p>예를 들어 이렇게 넣습니다. 카드사와 결제일마다 다르니 꼭 명세서를 확인해 주세요.</p>
+    <ul>
+      <li>결제일 14일 · 지난달 1일~말일 사용분 → <b>전월 1일부터 전월 말일까지</b></li>
+      <li>결제일 25일 · 지난달 12일~이번 달 11일 사용분 → <b>전월 12일부터 당월 11일까지</b></li>
+    </ul>
+    <p>이용기간 아래에 <b>다음 결제 12.14 → 11.1~11.30 사용분 (30일)</b>처럼 실제 날짜가 표시됩니다. 명세서의 날짜와 같은지 보고 저장하세요. 기간이 한 달(28~31일)보다 길거나 짧으면, 또는 결제일 뒤에 끝나면 저장할 때 한 번 더 확인을 받습니다.</p>
+    <figure class="guide-img"><img src="/guide/img/card-setting.png" alt="더보기 › 금융상품 › 카드 — 카드 목록과 결제일·이용기간 입력, 다음 결제 날짜 미리 보기" loading="lazy"/></figure>
+    <p class="guide-note">결제일을 비워 두어도 카드는 쓸 수 있지만, 아래 5번의 <b>결제일 기준</b> 집계에서는 빠집니다.</p>
+
+    <h2>2. 카드로 쓴 돈 적기</h2>
+    <p><b>가계부 쓰기 › 지출</b>에서 분류와 금액을 넣고 결제수단을 <b>카드</b>로 둔 뒤, 아래에서 카드를 고릅니다. 날짜는 <b>카드를 쓴 날</b>로 적어요.</p>
+    <ul>
+      <li><b>분리입력</b> — 한 번에 카드와 현금을 섞어 낸 경우 카드 금액과 현금 금액을 따로 넣습니다.</li>
+      <li><b>할부</b> — 개월 수를 고르면 금액을 달마다 나눠 적어 줍니다.</li>
+      <li>한 영수증을 여러 소분류로 나누려면, 소분류와 금액을 바꿔 가며 <b>목록에 추가</b>를 누르고 마지막에 <b>전체 저장</b>을 누르세요. 분류를 정하는 방법은 <a href="/guide/category">카테고리(분류) 정리하기</a>에 있어요.</li>
+    </ul>
+
+    <h2>3. 카드대금 적기</h2>
+    <p>카드값이 통장에서 빠져나가면 <b>가계부 쓰기 › 카드대금</b>에 적습니다. 날짜는 <b>빠져나간 날</b>입니다.</p>
+    <ol>
+      <li>날짜를 고르고 <b>카드명</b>을 넣거나 아래 이름을 누릅니다.</li>
+      <li>등록한 카드라면 <b>결제예정액</b>이 사용 기간과 함께 나옵니다. 그 기간에 그 카드로 적어 둔 지출을 더한 금액이에요.</li>
+      <li>명세서 금액과 같으면 <b>이 금액 입력</b>을 누르고, 다르면 실제로 빠져나간 금액을 <b>납부금액</b>에 넣습니다.</li>
+    </ol>
+    <figure class="guide-img" style="max-width:470px"><img src="/guide/img/card-bill.png" alt="가계부 쓰기 › 카드대금 — 결제예정액과 이 금액 입력" loading="lazy"/></figure>
+    <p class="guide-note">카드대금은 <b>지출 합계에 다시 더하지 않습니다.</b> 그 돈은 카드를 쓴 날 이미 지출로 적혀 있기 때문이에요. 카드대금은 통장에서 돈이 나간 기록으로만 쓰입니다.</p>
+
+    <h2>4. 화면마다 기준이 달라요</h2>
+    <ul>
+      <li><b>홈 · 분석의 지출</b> — <b>쓴 날</b> 기준입니다. 카드로 쓴 돈은 그날 지출에 들어가고, 카드대금은 빼지 않습니다. 홈의 <b>생활 수지</b>도 이 기준이에요.</li>
+      <li><b>달력의 현금잔액</b> — <b>통장에서 나간 날</b> 기준입니다. 신용카드로 쓴 날에는 줄지 않고, 카드대금을 적은 날 한꺼번에 줄어듭니다. 체크카드는 쓴 날 바로 줄어요.</li>
+    </ul>
+
+    <h2>5. 결제일에 나갈 카드값 미리 보기</h2>
+    <p><b>분석 › 월별 상세</b>에서 <b>카드사용</b> 탭을 열면 카드별 사용액을 두 가지 기준으로 볼 수 있습니다.</p>
+    <ul>
+      <li><b>시작일 기준</b> — 쓴 날을 한 달의 시작일(기본 1일)에 맞춰 달마다 묶습니다. 다른 탭과 같은 기준이에요.</li>
+      <li><b>결제일 기준</b> — 카드에 등록한 결제일과 이용기간으로 묶습니다. 각 달 칸에는 <b>그달 결제일에 청구될 금액</b>이 들어가요.</li>
+    </ul>
+    <p>결제일 기준에서는 카드 이름 아래에 <b>12.14 결제 · 11.1~11.30 사용분</b>처럼 어떤 기간을 모았는지 함께 적힙니다.</p>
+    <figure class="guide-img"><img src="/guide/img/card-pay.png" alt="분석 › 월별 상세 › 카드사용 — 결제일 기준 표" loading="lazy"/></figure>
+    <p>결제일 기준 표에 들어가지 않는 것은 표 위에 따로 알려 드립니다.</p>
+    <ul>
+      <li><b>결제일을 등록하지 않은 카드</b> — 옆의 <b>카드 설정</b>을 눌러 바로 등록할 수 있어요.</li>
+      <li><b>체크카드</b> — 청구서 없이 바로 빠져나가서 넣지 않습니다.</li>
+      <li><b>카드명이 없는 사용분</b> — 어느 카드인지 알 수 없어 빠집니다.</li>
+    </ul>
+    <p>표의 금액을 누르면 <b>내역 › 카드사용</b>으로 넘어가, 그 카드의 그 사용 기간 내역만 보여 줍니다.</p>
+    <figure class="guide-img"><img src="/guide/img/card-ledger.png" alt="금액을 눌러 연 내역 › 카드사용 — 한 카드의 한 사용 기간" loading="lazy"/></figure>
+
+    <h2>6. 실제로 낸 카드대금과 맞춰 보기</h2>
+    <p>같은 화면의 <b>카드대금</b> 탭에는 3번에서 적은 카드대금이 카드별·달별로 모입니다. 카드사용 탭의 <b>결제일 기준</b>과 같은 방법으로 달을 나누기 때문에, 두 표의 같은 칸을 비교하면 예정한 금액과 실제로 낸 금액을 맞춰 볼 수 있어요.</p>
+    <figure class="guide-img"><img src="/guide/img/card-billtab.png" alt="분석 › 월별 상세 › 카드대금 — 카드별로 기록한 카드대금" loading="lazy"/></figure>
+    <p>금액이 다르다면 이런 경우가 많습니다.</p>
+    <ul>
+      <li>가계부에 빠뜨린 카드 사용이 있다.</li>
+      <li>같은 카드를 다른 이름으로 적은 내역이 있다. <b>더보기 › 데이터 점검</b>의 <b>카드명</b>에서 찾을 수 있어요.</li>
+      <li>이용기간이 명세서와 다르게 등록되어 있다. 1번의 실제 날짜 미리 보기로 확인해 주세요.</li>
+    </ul>
+
+    <h2>7. 카드 이름을 바꾸거나 그만 쓸 때</h2>
+    <ul>
+      <li><b>이름 바꾸기</b> — 카드 목록에서 <b>수정</b>을 눌러 이름을 바꾸면, 그 이름으로 적힌 과거 내역도 함께 바꿀지 묻습니다. <b>과거 내역도 함께 바꾸기</b>를 고르면 카드별 합계가 끊기지 않아요.</li>
+      <li><b>그만 쓰는 카드</b> — <b>삭제</b>를 눌렀을 때 그 카드로 적은 내역이 있으면 <b>해지 항목으로 보관</b>을 권합니다. 입력할 때 고르는 목록에서만 빠지고, 과거 내역과 분석은 그대로 남아요.</li>
+    </ul>
+
+    <h2>8. 부가 설정</h2>
+    <p>카드 수정 화면의 <b>부가 설정</b>을 펼치면 넣을 수 있어요. 모두 선택 사항입니다.</p>
+    <ul>
+      <li><b>카드번호 앞 6자리</b> — 영수증 사진으로 입력할 때 어느 카드인지 알아보는 데 씁니다.</li>
+      <li><b>유효기간</b> — 만료가 가까워지면 카드 목록에 표시해 드려요.</li>
+      <li><b>전월실적 기준</b> — 카드 혜택에 필요한 실적 금액을 넣으면 카드 목록에 지난달·이번 달 사용액이 함께 나옵니다. 실적 기간(달력 월 또는 이용기간)과 실적에서 뺄 소분류도 고를 수 있어요.</li>
+    </ul>
+
+    <div class="guide-cta">
+      <p>몬스토리는 기본 가계부 기능을 무료로 제공해요. 가입 전에 샘플 데이터로 먼저 둘러보셔도 됩니다.</p>
+      <div><a class="btn btn-p" href="https://monstory.app/">무료로 시작하기</a><a class="btn btn-o" href="https://monstory.app/?demo">가입 없이 둘러보기</a></div>
+    </div>
+    <p class="guide-back"><a href="/guide/">← 사용 가이드 목록</a></p>
+  </main>
+  <footer><div class="wrap ft">
+    <!-- 하단 — 링크 → 사업자 정보(전자상거래법 표시, monstory.app 약관·방침·환불 정책 하단과 같은 내용) → 저작권. 바꾸면 모든 페이지. -->
+    <nav class="ft-links"><a href="https://monstory.app/terms.html">이용약관</a><a href="https://monstory.app/privacy.html">개인정보처리방침</a><a href="https://monstory.app/refund.html">환불 정책</a><a href="/pricing">요금 안내</a></nav>
+    <div class="ft-biz">
+      <span class="g"><span>주식회사 어플라이</span><span>대표자 이건우</span></span><span class="g"><span>사업자등록번호 852-88-01183<a class="ft-chk" href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=8528801183" target="_blank" rel="noopener">사업자정보확인</a></span></span><span class="g"><span>통신판매업 신고번호 제2022-경기파주-1463호</span></span><br>
+      <span class="g"><span class="addr">경기도 파주시 금빛로 24-21, 6층 604호(금촌동, 보람프라자)</span></span><span class="g"><span>전화 0507-1496-0803</span><span><a href="mailto:contactus@aply.biz" style="color:inherit">contactus@aply.biz</a></span></span>
+    </div>
+    <p class="ft-cp">© 2026 APLY Inc. · MonStory</p>
+  </div></footer>
+</body>
+</html>
